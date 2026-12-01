@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./logo.svg" alt="Vest Logo" width="110" height="110" />
+  <img src="./logo.png" alt="Vest Logo" width="260" />
   <h1>VEST</h1>
   <p><strong>Diseñado por Cristhian</strong></p>
   <p>Cliente de streaming ligero para Android y Android TV</p>
